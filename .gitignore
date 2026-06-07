@@ -1,0 +1,23 @@
+# Root gitignore for CollabNest AI
+
+# Node modules
+node_modules/
+
+# Environment files (do NOT commit secrets)
+.env
+backend/.env
+frontend/.env
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
+
+# Vite / npm
+package-lock.json
+yarn.lock
