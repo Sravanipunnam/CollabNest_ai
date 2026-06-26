@@ -1,138 +1,401 @@
-# CollabNest AI
+# 🚀 CollabNest AI
 
-AI-powered collaboration and productivity platform for students, project teams, startups, developers, and small organizations.
+> An AI-powered Team Collaboration and Productivity Platform built using the MERN Stack with Google Gemini AI.
 
-Built with the **MERN stack** (MongoDB, Express, React, Node) + **Gemini AI**.
+🌐 **Live Demo:** https://YOUR_VERCEL_URL.vercel.app
 
----
+⚙️ **Backend API:** https://collabnest-ai.onrender.com
 
-## Features
-
-- JWT authentication (signup / login / logout) with bcrypt password hashing
-- Protected routes (frontend + backend middleware)
-- User profile management
-- Workspaces: create / edit / delete / invite members
-- Tasks: create / assign / set priority, deadline, status (CRUD)
-- Kanban-style task board (To Do / In Progress / Done)
-- Dashboard analytics (task counts, completion rate, upcoming deadlines)
-- AI Assistant powered by **Google Gemini** (productivity suggestions, task breakdown, summaries)
-- Responsive dashboard layout with mobile-friendly navigation
-- Clean modern SaaS-style UI
+💻 **GitHub Repository:** https://github.com/Sravanipunnam/CollabNest_ai
 
 ---
 
-## Project Structure
+# 📌 Overview
 
-```
-collabnest-ai/
-├── backend/                 # Express + Mongoose API
-│   ├── config/              # DB connection
-│   ├── controllers/         # Route handlers
-│   ├── middleware/          # JWT auth, error handling
-│   ├── models/              # Mongoose schemas
-│   ├── routes/              # Express routes
-│   ├── utils/               # Helpers (Gemini client, JWT)
-│   ├── server.js
-│   ├── .env.example
-│   └── package.json
-└── frontend/                # React + React Router (Vite)
-    ├── src/
-    │   ├── components/
-    │   ├── context/         # AuthContext
-    │   ├── pages/           # Landing, Auth, Dashboard, Workspaces, Tasks, Assistant, Profile
-    │   ├── services/        # axios API client
-    │   └── styles/          # CSS
-    ├── .env.example
-    └── package.json
-```
+CollabNest AI is a modern project management and collaboration platform where teams can create workspaces, manage tasks, and improve productivity with the help of AI.
+
+The application provides secure authentication, workspace management, task tracking, and an AI assistant powered by Google's Gemini API.
 
 ---
 
-## Prerequisites
+# ✨ Features
 
-- Node.js >= 18
-- MongoDB (local install or MongoDB Atlas)
-- Google Gemini API key — https://aistudio.google.com/app/apikey
+## 🔐 Authentication
 
----
-
-## Setup
-
-### 1. Backend
-
-```bash
-cd backend
-cp .env.example .env
-# fill in MONGO_URI, JWT_SECRET, GEMINI_API_KEY
-npm install
-npm run dev
-```
-
-Backend runs on `http://localhost:5000`.
-
-### 2. Frontend
-
-```bash
-cd frontend
-cp .env.example .env
-# VITE_API_URL=http://localhost:5000/api
-npm install
-npm run dev
-```
-
-Frontend runs on `http://localhost:5173`.
+- User Registration
+- Secure Login
+- JWT Authentication
+- Password Hashing using bcrypt
+- Protected Routes
 
 ---
 
-## Environment Variables
+## 👥 Workspace Management
 
-### backend/.env
-```
-PORT=5000
-MONGO_URI=mongodb://localhost:27017/collabnest
-JWT_SECRET=replace_with_a_long_random_string
-JWT_EXPIRES_IN=7d
-GEMINI_API_KEY=your_google_gemini_api_key
-CLIENT_URL=http://localhost:5173
-```
-
-### frontend/.env
-```
-VITE_API_URL=http://localhost:5000/api
-```
+- Create Workspace
+- View Workspaces
+- Manage Team Collaboration
 
 ---
 
-## API Routes
+## ✅ Task Management
 
-| Method | Endpoint                          | Auth | Description              |
-|--------|-----------------------------------|------|--------------------------|
-| POST   | /api/auth/signup                  | —    | Register                 |
-| POST   | /api/auth/login                   | —    | Login                    |
-| GET    | /api/auth/me                      | ✓    | Current user             |
-| PUT    | /api/users/profile                | ✓    | Update profile           |
-| GET    | /api/workspaces                   | ✓    | List my workspaces       |
-| POST   | /api/workspaces                   | ✓    | Create workspace         |
-| GET    | /api/workspaces/:id               | ✓    | Get workspace            |
-| PUT    | /api/workspaces/:id               | ✓    | Update workspace         |
-| DELETE | /api/workspaces/:id               | ✓    | Delete workspace         |
-| POST   | /api/workspaces/:id/members       | ✓    | Add member by email      |
-| GET    | /api/tasks/workspace/:workspaceId | ✓    | List tasks in workspace  |
-| POST   | /api/tasks                        | ✓    | Create task              |
-| PUT    | /api/tasks/:id                    | ✓    | Update task              |
-| DELETE | /api/tasks/:id                    | ✓    | Delete task              |
-| POST   | /api/ai/chat                      | ✓    | Gemini AI assistant      |
+- Create Tasks
+- Update Tasks
+- Delete Tasks
+- Track Task Status
+
+---
+
+## 🤖 AI Assistant
+
+Powered by Google Gemini API
+
+- AI Task Suggestions
+- Productivity Assistance
+- Smart Responses
+
+---
+
+## 🎨 Responsive UI
+
+- Mobile Friendly
+- Modern Interface
+- React + Vite
+- Fast Performance
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- React.js
+- Vite
+- React Router
+- Axios
+- CSS
+
+---
+
+## Backend
+
+- Node.js
+- Express.js
+- JWT
+- bcryptjs
+- Morgan
+- CORS
+
+---
+
+## Database
+
+- MongoDB Atlas
+- Mongoose
+
+---
+
+## AI
+
+- Google Gemini API
 
 ---
 
 ## Deployment
 
-- **Backend**: Render, Railway, Fly.io, or any Node host. Set env vars in dashboard.
-- **Frontend**: Vercel, Netlify. Set `VITE_API_URL` to the deployed backend URL.
-- **Database**: MongoDB Atlas free tier.
+Frontend
+
+- Vercel
+
+Backend
+
+- Render
+
+Database
+
+- MongoDB Atlas
 
 ---
 
-## License
+# 📂 Project Structure
 
-MIT — built as a full-stack developer portfolio project.
+```
+CollabNest_ai
+│
+├── frontend
+│   ├── src
+│   ├── public
+│   ├── package.json
+│   └── vite.config.js
+│
+├── backend
+│   ├── config
+│   ├── controllers
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   ├── server.js
+│   └── package.json
+│
+└── README.md
+```
+
+---
+
+# 🔄 Application Flow
+
+```
+User
+
+↓
+
+React Frontend
+
+↓
+
+Axios API Requests
+
+↓
+
+Express Backend
+
+↓
+
+JWT Authentication
+
+↓
+
+MongoDB Atlas
+
+↓
+
+Response to Frontend
+```
+
+---
+
+# 🔐 Authentication Flow
+
+```
+Register
+
+↓
+
+Password encrypted using bcrypt
+
+↓
+
+User stored in MongoDB
+
+↓
+
+Login
+
+↓
+
+Password Verification
+
+↓
+
+JWT Token Generated
+
+↓
+
+Protected Routes
+```
+
+---
+
+# 📦 API Endpoints
+
+## Authentication
+
+```
+POST /api/auth/signup
+
+POST /api/auth/login
+```
+
+---
+
+## Users
+
+```
+GET /api/users
+```
+
+---
+
+## Workspaces
+
+```
+GET /api/workspaces
+
+POST /api/workspaces
+
+PUT /api/workspaces/:id
+
+DELETE /api/workspaces/:id
+```
+
+---
+
+## Tasks
+
+```
+GET /api/tasks
+
+POST /api/tasks
+
+PUT /api/tasks/:id
+
+DELETE /api/tasks/:id
+```
+
+---
+
+## AI
+
+```
+POST /api/ai
+```
+
+---
+
+# 🚀 Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/Sravanipunnam/CollabNest_ai.git
+```
+
+---
+
+## Backend Setup
+
+```bash
+cd backend
+
+npm install
+```
+
+Create `.env`
+
+```env
+PORT=5000
+
+MONGO_URI=YOUR_MONGODB_URI
+
+JWT_SECRET=YOUR_SECRET
+
+JWT_EXPIRES_IN=7d
+
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+
+CLIENT_URL=http://localhost:5173
+```
+
+Run Backend
+
+```bash
+npm run dev
+```
+
+---
+
+## Frontend Setup
+
+```bash
+cd frontend
+
+npm install
+```
+
+Create `.env`
+
+```env
+VITE_API_URL=http://localhost:5000/api
+```
+
+Run Frontend
+
+```bash
+npm run dev
+```
+
+---
+
+# 🌍 Deployment
+
+Frontend
+
+- Vercel
+
+Backend
+
+- Render
+
+Database
+
+- MongoDB Atlas
+
+---
+
+# 📷 Screenshots
+
+Add screenshots here.
+
+Example:
+
+```
+Home Page
+
+Login
+
+Signup
+
+Dashboard
+
+Workspace
+
+Task Management
+
+AI Assistant
+```
+
+---
+
+# 🎯 Future Enhancements
+
+- Team Invitations
+- Real-time Notifications
+- File Uploads
+- Calendar Integration
+- Chat System
+- Dark Mode
+- Email Notifications
+- Analytics Dashboard
+
+---
+
+# 👩‍💻 Author
+
+**Sravani Punnam**
+
+GitHub
+
+https://github.com/Sravanipunnam
+
+LinkedIn
+
+https://www.linkedin.com/in/sravani-punnam-17241a291/
+
+---
+
+# ⭐ Support
+
+If you like this project,
+
+⭐ Star the repository.
