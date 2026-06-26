@@ -2,7 +2,7 @@
 
 > An AI-powered Team Collaboration and Productivity Platform built using the MERN Stack with Google Gemini AI.
 
-🌐 **Live Demo:** https://YOUR_VERCEL_URL.vercel.app
+🌐 **Live Demo:** https://collab-nest-ai.vercel.app/
 
 ⚙️ **Backend API:** https://collabnest-ai.onrender.com
 
